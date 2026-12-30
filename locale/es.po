@@ -121,3 +121,11 @@ msgstr "Líneas de venta"
 msgctxt "selection:product.template,service_available_on:"
 msgid "Sales"
 msgstr "Ventas"
+
+msgctxt "model:party-extra_product,string:"
+msgid "Party - Extra Product"
+msgstr "Tercero - Producto adicional"
+
+msgctxt "model:sale.sale-extra_product,string:"
+msgid "Sale - Extra Product"
+msgstr "Venta - Producto adicional"
